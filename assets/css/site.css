@@ -435,3 +435,9 @@ html.locked .gate{display:grid;place-items:center;min-height:100svh;padding:24px
 .reg-pick{display:block;text-decoration:none;color:inherit;border-top:5px solid var(--rust)}
 .reg-pick .go{font-family:var(--display);font-weight:700;letter-spacing:.06em;color:var(--pine)}
 .reg-sub{margin:44px 0 18px;font-size:1.6rem;scroll-margin-top:90px}
+
+/* camp expectations */
+.expect{list-style:none;counter-reset:x;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-template:repeat(5,auto)/1fr 1fr;gap:14px 36px}
+.expect li{counter-increment:x;position:relative;padding:6px 0 6px 50px}
+.expect li::before{content:counter(x);position:absolute;left:0;top:3px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--rust);color:#fff;font-family:var(--display);font-weight:700}
+@media (max-width:760px){.expect{grid-auto-flow:row;grid-template:none/1fr}}
