@@ -5,7 +5,7 @@
 const CAMP = {
   start: '2027-07-13T07:00:00-04:00',
   links: {
-    registrationForm: '',   // Google Form (public link for parents)
+    registrationForm: 'https://docs.google.com/forms/d/1Pts-dMNYKihZ_U682MhHzoRYfpfm7PXncLog1-QHBfE/viewform',   // Google Form (public link for parents)
     adultForm: 'https://forms.gle/GHUvFAzLGYs2QGJTA', // Google Form for leaders, dads and other adults
     youthProtection: 'https://www.churchofjesuschrist.org/callings/safety/protecting-children-and-youth?lang=eng',
     permissionPdf: 'https://assets.churchofjesuschrist.org/ec/6a/ec6a32b2ded011eda8abeeeeac1eefc32321140e/pd60004035_000_interactive.pdf',
