@@ -8,7 +8,7 @@ const CAMP = {
     registrationForm: 'https://docs.google.com/forms/d/1Pts-dMNYKihZ_U682MhHzoRYfpfm7PXncLog1-QHBfE/viewform',   // Google Form (public link for parents)
     adultForm: 'https://forms.gle/GHUvFAzLGYs2QGJTA', // Google Form for leaders, dads and other adults
     youthProtection: 'https://www.churchofjesuschrist.org/callings/safety/protecting-children-and-youth?lang=eng',
-    permissionPdf: 'https://assets.churchofjesuschrist.org/ec/6a/ec6a32b2ded011eda8abeeeeac1eefc32321140e/pd60004035_000_interactive.pdf',
+    permissionPdf: 'assets/docs/ym-camp-2027-permission-form.pdf',
     mapGuidebook: 'https://www.amazon.com/dp/1957347015',
     // Leaders only — these open in Google and are protected by Google sharing:
     responsesSheet: 'https://docs.google.com/spreadsheets/d/1lFMrcqK5gZoSB7FvAg6ObuEcLEXEgM3c4PwF7X6qVuM/edit', // Google Sheet with registration responses
@@ -29,7 +29,7 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- links from settings ---------- */
 $$('[data-link]').forEach(a => {
   const url = CAMP.links[a.dataset.link];
-  if (url) { a.href = url; if (/^https?:/.test(url)) { a.target = '_blank'; a.rel = 'noopener'; } }
+  if (url) { a.href = url; if (/^https?:|\.pdf$/.test(url)) { a.target = '_blank'; a.rel = 'noopener'; } }
   else {
     a.removeAttribute('href');
     a.setAttribute('aria-disabled', 'true');
