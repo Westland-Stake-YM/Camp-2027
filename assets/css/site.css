@@ -441,3 +441,4 @@ html.locked .gate{display:grid;place-items:center;min-height:100svh;padding:24px
 .expect li{counter-increment:x;position:relative;padding:6px 0 6px 50px}
 .expect li::before{content:counter(x);position:absolute;left:0;top:3px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--rust);color:#fff;font-family:var(--display);font-weight:700}
 @media (max-width:760px){.expect{grid-auto-flow:row;grid-template:none/1fr}}
+.sec-head.stack{display:block}.sec-head.stack .lede{margin-top:14px}
